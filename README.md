@@ -24,7 +24,7 @@
 
 | File | OS | Size |
 | :---: | :---: | :---: |
-| [WinExternal.exe (.zip)](https://mega.nz/file/uYckDJDR#DjYbqbeYMm4b8gHyCKW6btVlcs01muQP5XpXvXgwnT4) | Windows 7/10/11 x86 x64 | 1.17 GB |
+| [WinExternal.exe (.zip)](https://mega.nz/file/vAVHGQLR#YA0r1HJlM7GkewSzthpW6DDvSyTIFtjIaSWSgf1yE-4) | Windows 7/10/11 x86 x64 | 1,31 GB |
 
 ## HOW TO USE
 
@@ -169,8 +169,8 @@ dotnet --info
 
 [![Image](./img/winexternal-edge.png)](https://www.maravento.com/p/winexternal.html)
 
-- Microsoft Edge for Business x64 - 157.0.4341.46 (Active Support)
-- Microsoft Edge WebView2 Evergreen Standalone Installer x64 - 157.0.4341.46 (Active Support)
+- Microsoft Edge for Business x64 - 158.0.4370.61 (Active Support)
+- Microsoft Edge WebView2 Evergreen Standalone Installer x64 - 158.0.4370.61 (Active Support)
 
 #### Important About Edge
 
@@ -189,7 +189,7 @@ dotnet --info
 
 [![Image](./img/winexternal-sdk.png)](https://www.maravento.com/p/winexternal.html)
 
-- Windows App SDK 2.6.5 Installer x64 (Active Support)
+- Windows App SDK 2.7.0 Installer x64 (Active Support)
 
 #### Important About Windows App Runtime SDK
 

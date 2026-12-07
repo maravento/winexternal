@@ -1,5 +1,10 @@
 # WinExternal Changelog
 
+2026.12.07
+Update: Windows App SDK 2.7.0 Installer x64
+Update: Microsoft Edge for Business x64 - 158.0.4370.61
+Update: Microsoft Edge WebView2 Evergreen Standalone Installer x64 - 158.0.4370.61
+
 2026.11.12
 Update: Visual C++ v14 (2026) Redistributable - 14.52.37029.0
 Update: Windows App SDK 2.6.5 Installer x64
