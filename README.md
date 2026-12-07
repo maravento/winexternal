@@ -24,7 +24,7 @@
 
 | File | OS | Size |
 | :---: | :---: | :---: |
-| [WinExternal.exe (.zip)](https://mega.nz/file/uYckDJDR#DjYbqbeYMm4b8gHyCKW6btVlcs01muQP5XpXvXgwnT4) | Windows 7/10/11 x86 x64 | 1.17 GB |
+| [WinExternal.exe (.zip)](https://mega.nz/file/6EFgARRQ#hLClCoZJ4spB6sP9OF87idDuNriWi9kVIh9ynK_0te8) | Windows 7/10/11 x86 x64 | 1,3 GB |
 
 ## HOW TO USE
 
@@ -157,7 +157,7 @@
 
 - Microsoft .NET 6.0.36 Desktop Runtime x64 LTS (EOS)
 - Microsoft .NET 8.0.34 Desktop Runtime x64 LTS (EOS)
-- Microsoft .NET 10.0.15 Desktop Runtime x64 LTS (Active Support)
+- Microsoft .NET 10.0.16 Desktop Runtime x64 LTS (Active Support)
 
 check with / verifique con:
 
@@ -169,8 +169,8 @@ dotnet --info
 
 [![Image](./img/winexternal-edge.png)](https://www.maravento.com/p/winexternal.html)
 
-- Microsoft Edge for Business x64 - 157.0.4341.46 (Active Support)
-- Microsoft Edge WebView2 Evergreen Standalone Installer x64 - 157.0.4341.46 (Active Support)
+- Microsoft Edge for Business x64 - 159.0.4402.55 (Active Support)
+- Microsoft Edge WebView2 Evergreen Standalone Installer x64 - 159.0.4402.55 (Active Support)
 
 #### Important About Edge
 
@@ -189,7 +189,7 @@ dotnet --info
 
 [![Image](./img/winexternal-sdk.png)](https://www.maravento.com/p/winexternal.html)
 
-- Windows App SDK 2.6.5 Installer x64 (Active Support)
+- Windows App SDK 2.7.2 Installer x64 (Active Support)
 
 #### Important About Windows App Runtime SDK
 
@@ -223,10 +223,10 @@ Get-AppxPackage -AllUsers *WindowsAppRuntime* | Select-Object Name, Version
 <table width="100%">
   <tr>
     <td style="width: 50%; vertical-align: top;">
-      WinExternal sends information to the developer, only for the purpose of verifying that the installation has been completed successfully. This information is used exclusively for statistical purposes and to improve the installer, without collecting personal data or compromising user privacy. Example:
+     WinExternal sends the developer information only to confirm that installation completed successfully. The information is used for statistics and to improve the installer. It includes the computer name, the Windows user name, the date and time, and the installation status. Example:
     </td>
     <td style="width: 50%; vertical-align: top;">
-      WinExternal envía información al desarrollador, únicamente con el propósito de verificar que la instalación se haya completado de manera exitosa. Esta información se utiliza exclusivamente para fines estadísticos y de mejora del instalador, sin recopilar datos personales ni comprometer la privacidad del usuario. Ejemplo:
+     WinExternal solo envía información al desarrollador para confirmar que la instalación finalizó correctamente. Esta información sirve para elaborar estadísticas y mejorar el instalador. Incluye el nombre del equipo, el usuario de Windows, la fecha y la hora, y el estado de la instalación. Ejemplo:
     </td>
   </tr>
 </table>
